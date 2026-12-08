@@ -4,183 +4,317 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bliss Sithole's software development, testing and networking portfolio.">
-  <title>Bliss Sithole | Software Developer</title>
+  <meta name="description" content="Meet Bliss Sithole — software developer, tester, and curious problem-solver. Explore projects, experiments, and practical solutions.">
+  <title>Bliss Sithole | Curious by Nature</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <header>
-    <nav class="container">
-      <a class="logo" href="#home">BS.</a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-      </div>
+  <header class="site-header">
+    <a class="logo" href="#home">bliss<span>.</span></a>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">My story</a>
+      <a href="#projects">Things I've made</a>
+      <a href="#explore">Explore</a>
+      <a href="#contact" class="nav-contact">Say hello ↗</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero container" id="home">
-      <p class="eyebrow">SOFTWARE DEVELOPMENT · QUALITY ASSURANCE</p>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, CURIOUS PERSON <span>✳</span></p>
 
-      <h1>Building useful software.<br>
-        <span>Testing it with care.</span>
-      </h1>
+        <h1>
+          I build it.<br>
+          <span>I break it.</span><br>
+          I figure out why it breaks.
+        </h1>
 
-      <p class="intro">
-        I'm Bliss, a Computer Science and Informatics graduate
-        interested in software development, system testing and
-        understanding how technology works.
-      </p>
-
-      <div class="actions">
-        <a class="button" href="#projects">Explore my work</a>
-        <a class="button secondary" href="#contact">Contact me</a>
-      </div>
-
-      <p class="qualification">
-        BSc Computer Science and Informatics · Graduate with distinction
-      </p>
-    </section>
-
-    <section class="section container" id="about">
-      <p class="eyebrow">01 / ABOUT ME</p>
-      <h2>Curious about how systems work.</h2>
-
-      <p>
-        I have a background in software development, database design
-        and system testing. I enjoy solving problems, understanding
-        how applications communicate, and checking that software
-        behaves as expected.
-      </p>
-
-      <p>
-        I'm also developing my networking and cybersecurity knowledge
-        through a hands-on virtual lab using Hyper-V, Ubuntu and
-        Windows Server.
-      </p>
-
-      <h3>Technical skills</h3>
-      <div class="skills">
-        <span>C#</span>
-        <span>ASP.NET</span>
-        <span>SQL Server</span>
-        <span>Flutter</span>
-        <span>Dart</span>
-        <span>Manual testing</span>
-        <span>API integration</span>
-        <span>Networking fundamentals</span>
-      </div>
-    </section>
-
-    <section class="section projects" id="projects">
-      <div class="container">
-        <p class="eyebrow">02 / SELECTED WORK</p>
-        <h2>Projects I've worked on.</h2>
-
-        <article class="project">
-          <p class="project-type">TEAM PROJECT</p>
-          <h3>PropertyCore Solution</h3>
-          <p class="tech">C# · ASP.NET · SQL Server · Flutter · Dart</p>
-          <p>
-            A student accommodation management system. My contributions
-            included database design, backend development, API development
-            and integration with the mobile application.
-          </p>
-          <a href="https://github.com/Bilie-016/propertycore-portfolio"
-             target="_blank" rel="noopener noreferrer">
-            View project portfolio →
-          </a>
-        </article>
-
-        <article class="project">
-          <p class="project-type">ACADEMIC PROJECT</p>
-          <h3>LifeAssist Pro</h3>
-          <p class="tech">ASP.NET Web Forms · Bootstrap</p>
-          <p>
-            A second-year web application project featuring a structured
-            website layout and reusable master-page components.
-          </p>
-          <a href="https://github.com/Bilie-016"
-             target="_blank" rel="noopener noreferrer">
-            Explore my GitHub →
-          </a>
-        </article>
-
-        <article class="project">
-          <p class="project-type">SELF-DIRECTED LAB</p>
-          <h3>Networking & Security Lab</h3>
-          <p class="tech">Hyper-V · Ubuntu · Windows Server</p>
-          <p>
-            A practical virtual lab exploring private networks, IP
-            addressing, ARP, firewall rules, connectivity testing
-            and system troubleshooting.
-          </p>
-          <a href="https://github.com/Bilie-016"
-             target="_blank" rel="noopener noreferrer">
-            Explore my GitHub →
-          </a>
-        </article>
-      </div>
-    </section>
-
-    <section class="section container" id="experience">
-      <p class="eyebrow">03 / EXPERIENCE</p>
-      <h2>Development and testing.</h2>
-
-      <h3>System Tester — Surveya</h3>
-      <p>
-        Perform manual and functional testing on production-level
-        systems, document defects, check reported issues and validate
-        fixes.
-      </p>
-
-      <h3>PropertyCore Solution — Team Lead & Developer</h3>
-      <p>
-        Contributed to database design, backend development and
-        mobile/API integration in a collaborative development team.
-      </p>
-    </section>
-
-    <section class="section services">
-      <div class="container">
-        <p class="eyebrow">04 / SERVICES</p>
-        <h2>How I can help.</h2>
-
-        <h3>Software development</h3>
-        <p>
-          Web applications, backend functionality, APIs and
-          improvements to existing software.
+        <p class="hero-description">
+          I'm Bliss — a software developer who enjoys solving problems,
+          testing ideas, and discovering how things work.
+          If something can be made better, I want to know how.
         </p>
 
-        <h3>Software testing</h3>
-        <p>
-          Manual and functional testing, bug documentation,
-          fix validation and regression testing.
-        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="button button-primary">
+            Come see what I've made ↗
+          </a>
+          <a href="#about" class="text-link">A little about me ↓</a>
+        </div>
 
-        <p>Available for suitable part-time and freelance projects.</p>
+        <p class="handwritten">Always asking "what if?" ✎</p>
+      </div>
+
+      <div class="hero-art" aria-label="A playful introduction to my work">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="art-note note-top">ideas in progress ✦</div>
+
+        <div class="art-card">
+          <div class="art-card-top">
+            <span class="dot dot-blue"></span>
+            <span class="dot dot-purple"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="card-label">THE WORKSHOP</span>
+          </div>
+
+          <div class="puzzle">
+            <div class="puzzle-piece piece-one">?</div>
+            <div class="puzzle-piece piece-two">!</div>
+            <div class="puzzle-piece piece-three">✳</div>
+            <div class="puzzle-piece piece-four">↗</div>
+          </div>
+
+          <p class="workshop-title">Curiosity in progress.</p>
+          <p class="workshop-caption">
+            Try something. Learn something. Try again.
+          </p>
+        </div>
+
+        <div class="art-note note-bottom">probably debugging ☕</div>
       </div>
     </section>
 
-    <section class="section container" id="contact">
-      <p class="eyebrow">05 / GET IN TOUCH</p>
-      <h2>Let's talk about your next project.</h2>
-      <p>I'm open to suitable opportunities and freelance projects.</p>
+    <section class="intro-strip">
+      <p>PART DEVELOPER</p>
+      <span>✳</span>
+      <p>PART PROBLEM-SOLVER</p>
+      <span>✳</span>
+      <p>ALWAYS CURIOUS</p>
+    </section>
 
-      <!-- Replace these links with your actual contact details. -->
-      <a href="https://github.com/Bilie-016">GitHub</a>
-      <span> · </span>
-      <a href="https://www.linkedin.com/">LinkedIn</a>
-      <p>Email: Add your professional email address.</p>
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE CONTEXT</p>
+        <h2>So, what do I actually do?</h2>
+        <p>
+          In simple terms, I make things, check that they work,
+          and investigate when they don't.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <article class="about-card card-blue">
+          <span class="card-emoji">🛠️</span>
+          <h3>I build things.</h3>
+          <p>
+            I create software that helps people organise information
+            and get things done. I enjoy turning an idea into
+            something people can actually use.
+          </p>
+          <a href="#projects">See what I've built ↗</a>
+        </article>
+
+        <article class="about-card card-lavender">
+          <span class="card-emoji">🔍</span>
+          <h3>I look for problems.</h3>
+          <p>
+            I test software, look for unexpected behaviour,
+            document what goes wrong, and check that fixes
+            solve the problem.
+          </p>
+          <a href="#projects">Explore my testing work ↗</a>
+        </article>
+
+        <article class="about-card card-yellow">
+          <span class="card-emoji">🧩</span>
+          <h3>I like figuring things out.</h3>
+          <p>
+            I'm interested in what happens behind the scenes —
+            how computers communicate, how systems connect,
+            and why things behave the way they do.
+          </p>
+          <a href="#explore">Explore my experiments ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW THINGS I'VE WORKED ON</p>
+        <h2>Ideas turned into real things.</h2>
+        <p>
+          Every project starts with a problem, a question,
+          or a desire to make something work better.
+        </p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-art property-art">
+            <span class="project-number">01 / BUILD</span>
+            <div class="building-illustration" aria-hidden="true">
+              <span>▥</span><span>▤</span><span>▥</span>
+            </div>
+            <span class="project-sticker">Made to organise ✳</span>
+          </div>
+
+          <div class="project-content">
+            <p class="project-type">SOFTWARE DEVELOPMENT</p>
+            <h3>PropertyCore Solution</h3>
+            <p>
+              A student accommodation management system designed
+              to help organise property information and support
+              everyday accommodation management.
+            </p>
+
+            <details>
+              <summary>Curious about the technical side?</summary>
+              <p>
+                I led the team and contributed to database design,
+                C# backend development, API integration, and the
+                Flutter mobile application.
+              </p>
+              <p class="tech-stack">C# · ASP.NET · SQL Server · Flutter · Dart</p>
+            </details>
+
+            <a class="project-link"
+               href="https://github.com/Bilie-016/propertycore-portfolio"
+               target="_blank" rel="noopener noreferrer">
+              Explore the project ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art life-art">
+            <span class="project-number">02 / CREATE</span>
+            <div class="life-illustration" aria-hidden="true">
+              <span>✓</span>
+              <span>✎</span>
+              <span>♡</span>
+            </div>
+            <span class="project-sticker">A second-year project</span>
+          </div>
+
+          <div class="project-content">
+            <p class="project-type">WEB DEVELOPMENT</p>
+            <h3>LifeAssist Pro</h3>
+            <p>
+              A university project that gave me experience building
+              a web application and bringing page layouts and
+              interactive elements together.
+            </p>
+
+            <details>
+              <summary>Curious about the technical side?</summary>
+              <p>
+                The project used ASP.NET Web Forms, a master page,
+                and Bootstrap components.
+              </p>
+              <p class="tech-stack">ASP.NET Web Forms · C# · Bootstrap</p>
+            </details>
+
+            <p class="project-link project-note">
+              University project
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art testing-art">
+            <span class="project-number">03 / INVESTIGATE</span>
+            <div class="testing-illustration" aria-hidden="true">
+              <span>✓</span><span>?</span><span>!</span>
+            </div>
+            <span class="project-sticker">Details matter 🔍</span>
+          </div>
+
+          <div class="project-content">
+            <p class="project-type">SOFTWARE TESTING</p>
+            <h3>Finding the things others miss</h3>
+            <p>
+              Through my work with Surveya, I test real software,
+              record bugs, check fixes, and help identify problems
+              that could affect the user experience.
+            </p>
+
+            <details>
+              <summary>Curious about my approach?</summary>
+              <p>
+                I carry out manual and functional tests, document
+                unexpected results, and retest reported issues
+                after changes have been made.
+              </p>
+              <p class="tech-stack">Manual testing · Functional testing · Bug reporting</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="explore-section" id="explore">
+      <div class="explore-copy">
+        <p class="eyebrow">CURRENTLY EXPLORING ✳</p>
+        <h2>What happens when two computers try to talk?</h2>
+        <p>
+          I've been building a small virtual lab on my own computer
+          to learn how machines find each other, communicate,
+          and protect themselves.
+        </p>
+        <p>
+          It's a hands-on way to understand the hidden systems
+          that help our digital world work.
+        </p>
+        <a href="#contact" class="button button-primary">
+          Ask me about the lab ↗
+        </a>
+      </div>
+
+      <div class="network-art" aria-label="Illustration of two connected computers">
+        <div class="computer computer-one">
+          <span class="computer-icon">▣</span>
+          <strong>Ubuntu</strong>
+          <small>Computer A</small>
+        </div>
+
+        <div class="connection">
+          <span>hello?</span>
+          <div class="connection-line"></div>
+          <span>hello!</span>
+        </div>
+
+        <div class="computer computer-two">
+          <span class="computer-icon">▣</span>
+          <strong>Windows</strong>
+          <small>Computer B</small>
+        </div>
+
+        <p class="network-caption">Two computers. One private network. Lots to learn.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">HAVE A QUESTION OR AN IDEA?</p>
+      <h2>Let's figure something out together.</h2>
+      <p>
+        Whether you're hiring, looking for help with a project,
+        or simply curious about what I do, I'd love to hear from you.
+      </p>
+
+      <div class="contact-actions">
+        <a class="button button-primary"
+           href="mailto:blisstsithole@gmail.com">
+          Send me an email ↗
+        </a>
+
+        <a class="button button-outline"
+           href="https://github.com/Bilie-016"
+           target="_blank" rel="noopener noreferrer">
+          Find me on GitHub
+        </a>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Bliss Sithole · Built with HTML and CSS.</p>
+  <footer class="site-footer">
+    <a class="logo" href="#home">bliss<span>.</span></a>
+    <p>Made with curiosity, patience, and probably a few bugs.</p>
+    <a href="#home">Back to the top ↑</a>
   </footer>
 
 </body>
